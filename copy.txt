@@ -1,0 +1,2226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart City Indramayu - Transforming Urban Living</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Login Page -->
+    <div id="login-page" class="page active">
+      <div class="login-container">
+        <div class="login-header">
+          <div class="logo">
+            <div class="logo-icon">🏙️</div>
+            <h1>Smart City Indramayu</h1>
+          </div>
+          <p>Enter the future of urban living</p>
+        </div>
+        <form id="login-form">
+          <div class="input-group">
+            <input type="text" id="username" placeholder="Username" required />
+          </div>
+          <div class="input-group">
+            <input
+              type="password"
+              id="password"
+              placeholder="Password"
+              required
+            />
+          </div>
+          <button type="submit" id="login-btn">Login to Smart City</button>
+          <p class="demo-note">Demo: Use any credentials to login</p>
+        </form>
+      </div>
+    </div>
+
+    <!-- Main Website -->
+    <div id="main-website" class="page">
+      <!-- Welcome Animation -->
+      <div id="welcome-animation">
+        <div class="welcome-content">
+          <h1 class="welcome-title">Hello, Welcome to</h1>
+          <h2 class="smart-city-title">Smart City, Smart People</h2>
+          <p class="team-name">by Kelompok 5</p>
+          <div class="loading-bar">
+            <div class="loading-progress"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="nav-logo">
+            <div class="logo-icon-small">🏙️</div>
+            <h2>Smart City Indramayu</h2>
+          </div>
+          <ul class="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Smart City</a></li>
+            <li><a href="#pillars">Pillars</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#implementation">Implementation</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Home Section -->
+      <section id="home" class="section">
+        <div class="hero">
+          <div class="hero-content">
+            <h1 class="hero-title">
+              Transforming <span class="highlight">Indramayu</span> into a Smart
+              City
+            </h1>
+            <p class="hero-subtitle">
+              Leveraging technology and innovation to enhance quality of life,
+              sustainability, and economic development for all citizens.
+            </p>
+            <div class="hero-stats">
+              <div class="stat">
+                <h3>45+</h3>
+                <p>Smart Solutions Implemented</p>
+              </div>
+              <div class="stat">
+                <h3>85%</h3>
+                <p>Citizen Satisfaction</p>
+              </div>
+              <div class="stat">
+                <h3>3</h3>
+                <p>National Awards</p>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="city-scape">
+              <div class="building b1"></div>
+              <div class="building b2"></div>
+              <div class="building b3"></div>
+              <div class="building b4"></div>
+              <div class="data-stream"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Smart City Section -->
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title">What is a Smart City?</h2>
+          <div class="about-content">
+            <div class="about-text">
+              <p>
+                A <strong>Smart City</strong> is an urban area that uses
+                different types of electronic methods and sensors to collect
+                data. Insights gained from that data are used to manage assets,
+                resources and services efficiently; in return, that data is used
+                to improve the operations across the city.
+              </p>
+
+              <p>
+                Smart Cities use
+                <strong
+                  >Information and Communication Technologies (ICT)</strong
+                >
+                to enhance quality, performance and interactivity of urban
+                services, to reduce costs and resource consumption, and to
+                improve contact between citizens and government.
+              </p>
+
+              <div class="key-features">
+                <h3>Key Characteristics of Smart Cities:</h3>
+                <ul>
+                  <li>Data-driven decision making</li>
+                  <li>Integrated technology infrastructure</li>
+                  <li>Sustainable resource management</li>
+                  <li>Enhanced citizen engagement</li>
+                  <li>Improved quality of life</li>
+                  <li>Economic competitiveness</li>
+                </ul>
+              </div>
+            </div>
+            <div class="about-visual">
+              <div class="smart-city-model">
+                <div class="model-core">Smart City Core</div>
+                <div class="model-layer layer-1">Infrastructure</div>
+                <div class="model-layer layer-2">Data & Analytics</div>
+                <div class="model-layer layer-3">Services</div>
+                <div class="model-layer layer-4">Citizens</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pillars Section -->
+      <section id="pillars" class="section">
+        <div class="container">
+          <h2 class="section-title">The 6 Pillars of Smart City</h2>
+          <div class="pillars-content">
+            <div class="pillar-card">
+              <div class="pillar-icon">🏛️</div>
+              <h3>Smart Governance</h3>
+              <p>
+                Transparent, efficient, and participatory governance through
+                digital platforms and e-services.
+              </p>
+              <ul>
+                <li>E-Government Services</li>
+                <li>Open Data Portal</li>
+                <li>Digital Public Participation</li>
+              </ul>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">💡</div>
+              <h3>Smart Economy</h3>
+              <p>
+                Innovation-driven economic development supporting
+                entrepreneurship and digital businesses.
+              </p>
+              <ul>
+                <li>Digital Innovation Hub</li>
+                <li>Smart Business Support</li>
+                <li>E-Commerce Development</li>
+              </ul>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">👨‍👩‍👧‍👦</div>
+              <h3>Smart People</h3>
+              <p>
+                Empowered citizens with digital literacy and access to lifelong
+                learning opportunities.
+              </p>
+              <ul>
+                <li>Digital Skills Training</li>
+                <li>Smart Education Programs</li>
+                <li>Cultural Development</li>
+              </ul>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">🌿</div>
+              <h3>Smart Environment</h3>
+              <p>
+                Sustainable management of natural resources and protection of
+                urban ecosystems.
+              </p>
+              <ul>
+                <li>Smart Waste Management</li>
+                <li>Air Quality Monitoring</li>
+                <li>Renewable Energy Implementation</li>
+              </ul>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">🚗</div>
+              <h3>Smart Mobility</h3>
+              <p>
+                Integrated, efficient, and sustainable transportation systems
+                for urban mobility.
+              </p>
+              <ul>
+                <li>Intelligent Traffic Management</li>
+                <li>Smart Parking Solutions</li>
+                <li>Integrated Public Transport</li>
+              </ul>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">🏠</div>
+              <h3>Smart Living</h3>
+              <p>
+                Enhanced quality of life through technology-enabled healthcare,
+                safety, and cultural services.
+              </p>
+              <ul>
+                <li>Smart Healthcare Services</li>
+                <li>Digital Public Safety</li>
+                <li>Smart Tourism</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Audio Section -->
+      <div class="multimedia-section">
+        <center><h3>Audio Guide</h3></center>
+        <p class="section-subtitle">
+          Listen to learn more about Smart City concepts
+        </p>
+        <div class="audio-container">
+          <div class="audio-card">
+            <div class="audio-icon">🎧</div>
+            <h4>Understanding Smart City Basics</h4>
+            <p>Learn the fundamental concepts of smart city development</p>
+            <audio controls class="audio-player">
+              <source src="#" type="audio/mpeg" />
+              Your browser does not support the audio element.
+            </audio>
+            <button class="play-btn">Play Audio Guide</button>
+          </div>
+          <div class="audio-card">
+            <div class="audio-icon">🔊</div>
+            <h4>Smart City Implementation</h4>
+            <p>How cities are transforming through technology</p>
+            <audio controls class="audio-player">
+              <source src="a.mp3" type="audio/mpeg" />
+              Your browser does not support the audio element.
+            </audio>
+            <button class="play-btn">Play Audio Guide</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Achievements Section -->
+      <section id="achievements" class="section">
+        <div class="container">
+          <h2 class="section-title">Indramayu's Smart City Achievements</h2>
+          <div class="achievements-content">
+            <div class="award-showcase">
+              <div class="award-card">
+                <div class="award-badge">🏆</div>
+                <h3>2023 Indonesia Smart City Award</h3>
+                <p><strong>Category:</strong> Smart Governance</p>
+                <p>
+                  <strong>Achievement:</strong> Best Implementation of
+                  E-Government Services in Medium-sized Cities
+                </p>
+                <div class="award-details">
+                  <p>
+                    Recognized for outstanding digital transformation in public
+                    services and citizen engagement platforms.
+                  </p>
+                </div>
+              </div>
+              <div class="award-card">
+                <div class="award-badge">🥇</div>
+                <h3>2022 Digital Innovation Award</h3>
+                <p><strong>Category:</strong> Smart Environment</p>
+                <p>
+                  <strong>Achievement:</strong> Excellence in Smart Waste
+                  Management System
+                </p>
+                <div class="award-details">
+                  <p>
+                    Awarded for innovative IoT-based waste monitoring and
+                    recycling initiatives.
+                  </p>
+                </div>
+              </div>
+              <div class="award-card">
+                <div class="award-badge">⭐</div>
+                <h3>2023 Sustainable City Award</h3>
+                <p><strong>Category:</strong> Community Development</p>
+                <p>
+                  <strong>Achievement:</strong> Top Performer in Digital
+                  Literacy Programs
+                </p>
+                <div class="award-details">
+                  <p>
+                    Recognized for exceptional community empowerment through
+                    technology education.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="achievement-stats">
+              <h3>Impact & Results</h3>
+              <div class="stat-grid">
+                <div class="impact-stat">
+                  <h4>75%</h4>
+                  <p>Reduction in service processing time</p>
+                </div>
+                <div class="impact-stat">
+                  <h4>40%</h4>
+                  <p>Increase in digital service usage</p>
+                </div>
+                <div class="impact-stat">
+                  <h4>60%</h4>
+                  <p>Improvement in waste management efficiency</p>
+                </div>
+                <div class="impact-stat">
+                  <h4>25,000+</h4>
+                  <p>Citizens trained in digital skills</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Implementation Section -->
+      <section id="implementation" class="section">
+        <div class="container">
+          <h2 class="section-title">Smart City Implementation in Indramayu</h2>
+          <div class="implementation-content">
+            <div class="implementation-phase">
+              <h3>Phase 1: Foundation (2020-2021)</h3>
+              <div class="phase-projects">
+                <div class="project-card">
+                  <h4>Digital Infrastructure</h4>
+                  <p>
+                    Deployment of fiber optic network and public WiFi in
+                    strategic locations
+                  </p>
+                  <span class="status completed">Completed</span>
+                </div>
+                <div class="project-card">
+                  <h4>E-Government Platform</h4>
+                  <p>
+                    Development of integrated digital services portal for
+                    citizens
+                  </p>
+                  <span class="status completed">Completed</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="implementation-phase">
+              <h3>Phase 2: Expansion (2022-2023)</h3>
+              <div class="phase-projects">
+                <div class="project-card">
+                  <h4>Smart Transportation</h4>
+                  <p>
+                    Intelligent traffic management system and smart parking
+                    solutions
+                  </p>
+                  <span class="status implemented">Implemented</span>
+                </div>
+                <div class="project-card">
+                  <h4>Environmental Monitoring</h4>
+                  <p>
+                    IoT sensors for air quality, water management, and waste
+                    monitoring
+                  </p>
+                  <span class="status implemented">Implemented</span>
+                </div>
+                <div class="project-card">
+                  <h4>Digital Education</h4>
+                  <p>
+                    Smart classrooms and digital learning platforms for schools
+                  </p>
+                  <span class="status implemented">Implemented</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="implementation-phase">
+              <h3>Phase 3: Innovation (2024-2025)</h3>
+              <div class="phase-projects">
+                <div class="project-card">
+                  <h4>AI-Powered Services</h4>
+                  <p>
+                    Artificial intelligence integration for predictive urban
+                    management
+                  </p>
+                  <span class="status planning">In Planning</span>
+                </div>
+                <div class="project-card">
+                  <h4>Smart Healthcare</h4>
+                  <p>Telemedicine and digital health records system</p>
+                  <span class="status planning">In Planning</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 class="section-title">Get Involved with Smart City Indramayu</h2>
+          <div class="contact-content">
+            <div class="contact-info">
+              <h3>Smart City Development Office</h3>
+              <div class="contact-item">
+                <strong>Address:</strong>
+                <p>
+                  Jl. Mayor Suratman No. 1, Indramayu, West Java, Indonesia
+                  45211
+                </p>
+              </div>
+              <div class="contact-item">
+                <strong>Email:</strong>
+                <p>smartcity@indramayukab.go.id</p>
+              </div>
+              <div class="contact-item">
+                <strong>Phone:</strong>
+                <p>+62 234 567 890</p>
+              </div>
+              <div class="contact-item">
+                <strong>Office Hours:</strong>
+                <p>Monday - Friday, 8:00 AM - 4:00 PM</p>
+              </div>
+            </div>
+            <div class="contact-form-container">
+              <h3>Send Us Your Ideas</h3>
+              <form class="contact-form">
+                <div class="form-group">
+                  <input type="text" placeholder="Your Name" required />
+                </div>
+                <div class="form-group">
+                  <input type="email" placeholder="Your Email" required />
+                </div>
+                <div class="form-group">
+                  <select required>
+                    <option value="">Select Category</option>
+                    <option value="suggestion">Suggestion</option>
+                    <option value="partnership">Partnership</option>
+                    <option value="volunteer">Volunteer</option>
+                    <option value="complaint">Complaint</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <textarea
+                    placeholder="Your Message"
+                    rows="5"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-content">
+            <div class="footer-section">
+              <h3>Smart City Indramayu</h3>
+              <p>
+                Transforming urban living through technology, innovation, and
+                community engagement.
+              </p>
+              <div class="social-links">
+                <a href="#">📘</a>
+                <a href="#">📷</a>
+                <a href="#">🐦</a>
+                <a href="#">📽️</a>
+              </div>
+            </div>
+            <div class="footer-section">
+              <h4>Quick Links</h4>
+              <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Smart City</a></li>
+                <li><a href="#pillars">Pillars</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+              </ul>
+            </div>
+            <div class="footer-section">
+              <h4>Services</h4>
+              <ul>
+                <li><a href="#">E-Government</a></li>
+                <li><a href="#">Smart Services</a></li>
+                <li><a href="#">Digital Payments</a></li>
+                <li><a href="#">Public Information</a></li>
+              </ul>
+            </div>
+            <div class="footer-section">
+              <h4>Newsletter</h4>
+              <p>Subscribe to updates on Smart City developments</p>
+              <div class="newsletter-form">
+                <input type="email" placeholder="Your email" />
+                <button>Subscribe</button>
+              </div>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>
+              &copy; 2023 Smart City Indramayu. All rights reserved. | Developed
+              by Kelompok 5
+            </p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
+======== style.css ==========
+
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #2e86ab;
+  --primary-dark: #1b5e7a;
+  --secondary: #a23b72;
+  --accent: #f18f01;
+  --accent-light: #fde6c9;
+  --light: #f7f7f7;
+  --dark: #2d3047;
+  --gray: #6c757d;
+  --success: #4caf50;
+  --warning: #ffc107;
+  --transition: all 0.3s ease;
+  --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--light);
+  color: var(--dark);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+}
+
+.page.active {
+  display: block;
+}
+
+/* Login Page Styles */
+#login-page {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+#login-page::before {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.1) 1px,
+    transparent 1px
+  );
+  background-size: 30px 30px;
+  animation: float 20s linear infinite;
+}
+
+.login-container {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: var(--shadow-lg);
+  width: 90%;
+  max-width: 450px;
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+  position: relative;
+  z-index: 2;
+  backdrop-filter: blur(10px);
+}
+
+.login-header {
+  margin-bottom: 2rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.logo-icon {
+  font-size: 3rem;
+}
+
+.login-header h1 {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.login-header p {
+  color: var(--gray);
+  font-size: 1rem;
+}
+
+.input-group {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 15px 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: var(--transition);
+  background-color: #f9f9f9;
+}
+
+.input-group input:focus {
+  border-color: var(--primary);
+  background-color: white;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(46, 134, 171, 0.2);
+}
+
+#login-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-top: 1rem;
+}
+
+#login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.demo-note {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+/* Welcome Animation */
+#welcome-animation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: welcomeExit 1s ease 3s forwards;
+}
+
+.welcome-content {
+  text-align: center;
+  color: white;
+  animation: welcomeFadeIn 1s ease;
+}
+
+.welcome-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 300;
+  opacity: 0;
+  animation: fadeInUp 0.8s ease 0.5s forwards;
+}
+
+.smart-city-title {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  background: linear-gradient(to right, #ffffff, var(--accent-light));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  opacity: 0;
+  animation: fadeInUp 0.8s ease 1s forwards;
+}
+
+.team-name {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0;
+  animation: fadeInUp 0.8s ease 1.5s forwards;
+}
+
+.loading-bar {
+  width: 300px;
+  height: 6px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.loading-progress {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(to right, var(--accent), #ffffff);
+  border-radius: 3px;
+  animation: loading 2s ease 1.5s forwards;
+}
+
+/* Main Website Styles */
+#main-website {
+  opacity: 0;
+  animation: mainFadeIn 1s ease 3.5s forwards;
+}
+
+/* Navigation */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  transition: var(--transition);
+  backdrop-filter: blur(10px);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-icon-small {
+  font-size: 1.5rem;
+}
+
+.nav-logo h2 {
+  color: var(--primary);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+}
+
+.nav-menu li {
+  margin-left: 2rem;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 500;
+  transition: var(--transition);
+  position: relative;
+  padding: 0.5rem 0;
+}
+
+.nav-menu a:hover {
+  color: var(--primary);
+}
+
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 3px;
+  bottom: 0;
+  left: 0;
+  background-color: var(--primary);
+  transition: var(--transition);
+  border-radius: 2px;
+}
+
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: var(--dark);
+  margin: 3px 0;
+  transition: var(--transition);
+  border-radius: 2px;
+}
+
+/* Sections */
+.section {
+  padding: 100px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: var(--primary);
+  position: relative;
+  font-weight: 700;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  padding: 0 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  gap: 3rem;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.highlight {
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  position: relative;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 2.5rem;
+  color: var(--gray);
+  line-height: 1.6;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 2rem;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat h3 {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.stat p {
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+.hero-visual {
+  flex: 1;
+  position: relative;
+  height: 500px;
+}
+
+.city-scape {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, #e3f2fd, #bbdefb);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.building {
+  position: absolute;
+  bottom: 0;
+  background: linear-gradient(to top, var(--primary), var(--primary-dark));
+  border-radius: 5px 5px 0 0;
+}
+
+.b1 {
+  width: 60px;
+  height: 200px;
+  left: 20%;
+}
+
+.b2 {
+  width: 80px;
+  height: 300px;
+  left: 35%;
+}
+
+.b3 {
+  width: 70px;
+  height: 250px;
+  left: 55%;
+}
+
+.b4 {
+  width: 90px;
+  height: 350px;
+  left: 75%;
+}
+
+.data-stream {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(transparent 50%, rgba(46, 134, 171, 0.1) 50%);
+  background-size: 100% 4px;
+  animation: dataFlow 10s linear infinite;
+}
+
+/* About Section */
+.about-content {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text p {
+  margin-bottom: 1.5rem;
+  line-height: 1.7;
+  font-size: 1.1rem;
+}
+
+.key-features {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.key-features h3 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.key-features ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.key-features li {
+  padding: 0.5rem 0;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.key-features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--success);
+  font-weight: bold;
+}
+
+.about-visual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.smart-city-model {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.model-core {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  box-shadow: var(--shadow);
+  z-index: 3;
+  animation: pulse 2s infinite;
+}
+
+.model-layer {
+  position: absolute;
+  border-radius: 50%;
+  border: 2px dashed var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  font-weight: 500;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.layer-1 {
+  width: 200px;
+  height: 200px;
+  animation: rotate 20s linear infinite;
+}
+
+.layer-2 {
+  width: 250px;
+  height: 250px;
+  animation: rotate 25s linear infinite reverse;
+}
+
+.layer-3 {
+  width: 300px;
+  height: 300px;
+  animation: rotate 30s linear infinite;
+}
+
+.layer-4 {
+  width: 350px;
+  height: 350px;
+  animation: rotate 35s linear infinite reverse;
+}
+
+/* Pillars Section */
+.pillars-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.pillar-card {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  text-align: center;
+  border-top: 5px solid var(--primary);
+}
+
+.pillar-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg);
+}
+
+.pillar-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.pillar-card h3 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.pillar-card p {
+  margin-bottom: 1.5rem;
+  color: var(--gray);
+}
+
+.pillar-card ul {
+  list-style-type: none;
+  text-align: left;
+  padding-left: 0;
+}
+
+.pillar-card li {
+  padding: 0.5rem 0;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.pillar-card li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-weight: bold;
+}
+
+/* Achievements Section */
+.achievements-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.award-showcase {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.award-card {
+  background: linear-gradient(135deg, white, #f8f9fa);
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  text-align: center;
+  border-left: 5px solid var(--accent);
+}
+
+.award-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.award-badge {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.award-card h3 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.award-card p {
+  margin-bottom: 0.5rem;
+}
+
+.award-details {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+}
+
+.achievement-stats {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.achievement-stats h3 {
+  text-align: center;
+  color: var(--primary);
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.impact-stat {
+  text-align: center;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+  border-radius: 10px;
+  transition: var(--transition);
+}
+
+.impact-stat:hover {
+  transform: scale(1.05);
+}
+
+.impact-stat h4 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Implementation Section */
+.implementation-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.implementation-phase {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.implementation-phase h3 {
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #eee;
+}
+
+.phase-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  padding: 1.5rem;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  transition: var(--transition);
+  border-left: 4px solid var(--primary);
+}
+
+.project-card:hover {
+  background-color: white;
+  box-shadow: var(--shadow);
+}
+
+.project-card h4 {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.project-card p {
+  color: var(--gray);
+  margin-bottom: 1rem;
+}
+
+.status {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.status.completed {
+  background-color: #e8f5e9;
+  color: var(--success);
+}
+
+.status.implemented {
+  background-color: #e3f2fd;
+  color: var(--primary);
+}
+
+.status.planning {
+  background-color: #fff3e0;
+  color: var(--accent);
+}
+
+/* Contact Section */
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.contact-info {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.contact-info h3 {
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.contact-item {
+  margin-bottom: 1.5rem;
+}
+
+.contact-item strong {
+  color: var(--dark);
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.contact-form-container {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.contact-form-container h3 {
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: var(--transition);
+  background-color: #f9f9f9;
+  font-family: "Poppins", sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--primary);
+  background-color: white;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(46, 134, 171, 0.2);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer */
+.footer {
+  background-color: var(--dark);
+  color: white;
+  padding: 3rem 0 1rem;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  color: white;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.footer-section p {
+  margin-bottom: 1rem;
+  color: #b0b0b0;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.footer-section li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+  color: #b0b0b0;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer-section a:hover {
+  color: white;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.social-links a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  transition: var(--transition);
+}
+
+.social-links a:hover {
+  background-color: var(--primary);
+  transform: translateY(-3px);
+}
+
+.newsletter-form {
+  display: flex;
+  margin-top: 1rem;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px 0 0 5px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.newsletter-form input::placeholder {
+  color: #b0b0b0;
+}
+
+.newsletter-form button {
+  padding: 10px 15px;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.newsletter-form button:hover {
+  background-color: var(--primary-dark);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #b0b0b0;
+  font-size: 0.9rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(10px, 10px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes welcomeFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes loading {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes welcomeExit {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.1);
+    visibility: hidden;
+  }
+}
+
+@keyframes mainFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes dataFlow {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 0 100%;
+  }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(46, 134, 171, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(46, 134, 171, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(46, 134, 171, 0);
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .section-title {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 100px;
+    gap: 2rem;
+  }
+
+  .hero-content {
+    margin-bottom: 2rem;
+  }
+
+  .hero-stats {
+    justify-content: center;
+  }
+
+  .about-content {
+    flex-direction: column;
+  }
+
+  .contact-content {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-title {
+    font-size: 2rem;
+  }
+
+  .smart-city-title {
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    position: fixed;
+    top: 70px;
+    right: -100%;
+    flex-direction: column;
+    background-color: white;
+    width: 80%;
+    max-width: 300px;
+    text-align: center;
+    transition: var(--transition);
+    box-shadow: var(--shadow-lg);
+    padding: 2rem 0;
+    border-radius: 0 0 0 15px;
+    z-index: 1001;
+  }
+
+  .nav-menu.active {
+    right: 0;
+  }
+
+  .nav-menu li {
+    margin: 1rem 0;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -6px);
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .pillars-content {
+    grid-template-columns: 1fr;
+  }
+
+  .award-showcase {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .welcome-title {
+    font-size: 1.8rem;
+  }
+
+  .smart-city-title {
+    font-size: 2.2rem;
+  }
+
+  .loading-bar {
+    width: 250px;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .hero {
+    padding: 0 1rem;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .section {
+    padding: 80px 0;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .login-container {
+    padding: 2rem 1.5rem;
+  }
+
+  .welcome-title {
+    font-size: 1.5rem;
+  }
+
+  .smart-city-title {
+    font-size: 1.8rem;
+  }
+
+  .loading-bar {
+    width: 200px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Multimedia Section Styles */
+.multimedia-section {
+  margin-bottom: 4rem;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--gray);
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.audio-container,
+.video-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.audio-card,
+.video-card,
+.qr-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  text-align: center;
+}
+
+.audio-card:hover,
+.video-card:hover,
+.qr-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.audio-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.audio-card h4,
+.video-card h4,
+.qr-card h4 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.audio-card p,
+.video-card p,
+.qr-card p {
+  color: var(--gray);
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.audio-player {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.play-btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: var(--transition);
+  font-weight: 500;
+}
+
+.play-btn:hover {
+  background: var(--primary-dark);
+}
+
+.video-placeholder {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.play-icon {
+  font-size: 3rem;
+  color: white;
+  z-index: 2;
+}
+
+.video-thumbnail {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-link,
+.qr-link {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.video-link:hover,
+.qr-link:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.qr-container {
+  display: flex;
+  justify-content: center;
+}
+
+.qr-code {
+  margin-bottom: 1.5rem;
+}
+
+.qr-placeholder {
+  width: 200px;
+  height: 200px;
+  background: white;
+  border: 2px dashed var(--primary);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  position: relative;
+}
+
+.qr-pattern {
+  width: 80%;
+  height: 80%;
+  background: linear-gradient(
+      45deg,
+      transparent 49%,
+      var(--primary) 49%,
+      var(--primary) 51%,
+      transparent 51%
+    ),
+    linear-gradient(
+      -45deg,
+      transparent 49%,
+      var(--primary) 49%,
+      var(--primary) 51%,
+      transparent 51%
+    );
+  background-size: 20px 20px;
+  opacity: 0.3;
+}
+
+.qr-text {
+  position: absolute;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* Responsive Design Updates */
+@media (max-width: 768px) {
+  .team-container {
+    padding: 2rem 1.5rem;
+  }
+
+  .team-header h1 {
+    font-size: 2rem;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .audio-container,
+  .video-container {
+    grid-template-columns: 1fr;
+  }
+
+  .multimedia-section {
+    margin-bottom: 3rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .team-container {
+    padding: 1.5rem 1rem;
+  }
+
+  .team-member {
+    padding: 1.5rem;
+  }
+
+  .member-photo {
+    font-size: 3rem;
+  }
+
+  .qr-placeholder {
+    width: 150px;
+    height: 150px;
+  }
+}
+
+
+========== script.js =======
+
+
+// DOM Content Loaded
+document.addEventListener("DOMContentLoaded", function () {
+  // Login Form Handler
+  const loginForm = document.getElementById("login-form");
+  const loginPage = document.getElementById("login-page");
+  const mainWebsite = document.getElementById("main-website");
+
+  loginForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    // Simple validation (in a real app, this would be more secure)
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
+
+    if (username && password) {
+      // Show loading animation
+      const loginBtn = document.getElementById("login-btn");
+      const originalText = loginBtn.textContent;
+      loginBtn.textContent = "Logging in...";
+      loginBtn.disabled = true;
+
+      // Simulate login process
+      setTimeout(function () {
+        // Hide login page with animation
+        loginPage.style.opacity = "0";
+        loginPage.style.transition = "opacity 0.5s ease";
+
+        setTimeout(function () {
+          loginPage.classList.remove("active");
+
+          // Show main website with animation
+          mainWebsite.classList.add("active");
+          setTimeout(function () {
+            mainWebsite.classList.add("active");
+          }, 100);
+
+          // Reset login button
+          loginBtn.textContent = originalText;
+          loginBtn.disabled = false;
+
+          // Reset form
+          loginForm.reset();
+        }, 500);
+      }, 1500);
+    }
+  });
+
+  // Navigation Scroll Effect
+  const navbar = document.querySelector(".navbar");
+  window.addEventListener("scroll", function () {
+    if (window.scrollY > 50) {
+      navbar.style.backgroundColor = "rgba(255, 255, 255, 0.98)";
+      navbar.style.boxShadow = "0 5px 15px rgba(0, 0, 0, 0.1)";
+    } else {
+      navbar.style.backgroundColor = "rgba(255, 255, 255, 0.95)";
+      navbar.style.boxShadow = "0 2px 10px rgba(0, 0, 0, 0.1)";
+    }
+  });
+
+  // Smooth Scrolling for Navigation Links
+  document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+    anchor.addEventListener("click", function (e) {
+      e.preventDefault();
+
+      const targetId = this.getAttribute("href");
+      if (targetId === "#") return;
+
+      const targetElement = document.querySelector(targetId);
+      if (targetElement) {
+        // Close mobile menu if open
+        navMenu.classList.remove("active");
+        hamburger.classList.remove("active");
+
+        window.scrollTo({
+          top: targetElement.offsetTop - 80,
+          behavior: "smooth",
+        });
+      }
+    });
+  });
+
+  // Mobile Menu Toggle
+  const hamburger = document.querySelector(".hamburger");
+  const navMenu = document.querySelector(".nav-menu");
+
+  hamburger.addEventListener("click", function () {
+    hamburger.classList.toggle("active");
+    navMenu.classList.toggle("active");
+  });
+
+  // Close mobile menu when clicking on a link
+  document.querySelectorAll(".nav-menu a").forEach((link) => {
+    link.addEventListener("click", function () {
+      hamburger.classList.remove("active");
+      navMenu.classList.remove("active");
+    });
+  });
+
+  // Animate elements on scroll
+  const animateOnScroll = function () {
+    const elements = document.querySelectorAll(
+      ".implementation-card, .pillar, .timeline-content"
+    );
+
+    elements.forEach((element) => {
+      const elementPosition = element.getBoundingClientRect().top;
+      const screenPosition = window.innerHeight / 1.2;
+
+      if (elementPosition < screenPosition) {
+        element.style.opacity = "1";
+        element.style.transform = "translateY(0)";
+      }
+    });
+  };
+
+  // Set initial state for animated elements
+  document
+    .querySelectorAll(".implementation-card, .pillar, .timeline-content")
+    .forEach((element) => {
+      element.style.opacity = "0";
+      element.style.transform = "translateY(20px)";
+      element.style.transition = "opacity 0.5s ease, transform 0.5s ease";
+    });
+
+  window.addEventListener("scroll", animateOnScroll);
+  // Trigger once on load
+  animateOnScroll();
+
+  // Form submission handlers
+  const contactForm = document.querySelector(".contact-form");
+  if (contactForm) {
+    contactForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      alert("Thank you for your message! We will get back to you soon.");
+      this.reset();
+    });
+  }
+
+  // CTA Button Handler
+  const ctaButton = document.querySelector(".cta-button");
+  if (ctaButton) {
+    ctaButton.addEventListener("click", function () {
+      document.querySelector("#implementation").scrollIntoView({
+        behavior: "smooth",
+      });
+    });
+  }
+
+  // Add interactive effects to diagram
+  const diagramNodes = document.querySelectorAll(".node");
+  diagramNodes.forEach((node) => {
+    node.addEventListener("mouseenter", function () {
+      this.style.transform = "scale(1.1)";
+      this.style.boxShadow = "0 8px 20px rgba(0, 0, 0, 0.15)";
+    });
+
+    node.addEventListener("mouseleave", function () {
+      this.style.transform = "scale(1)";
+      this.style.boxShadow = "0 3px 10px rgba(0, 0, 0, 0.1)";
+    });
+  });
+});
+
+
+
+
+
+
+// Script untuk perbaikan video section
+      document.addEventListener("DOMContentLoaded", function () {
+        // Fungsi untuk mengganti video YouTube
+        const playlistItems = document.querySelectorAll(".playlist-item");
+        const youtubeContainer = document.querySelector(
+          ".youtube-container iframe"
+        );
+
+        if (playlistItems.length > 0 && youtubeContainer) {
+          playlistItems.forEach((item) => {
+            item.addEventListener("click", function () {
+              const videoUrl = this.getAttribute("data-video");
+              if (videoUrl) {
+                youtubeContainer.src = videoUrl + "?autoplay=1";

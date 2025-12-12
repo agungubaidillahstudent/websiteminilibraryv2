@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mini Library Edukatif - Penerapan Smart City di Kabupaten Indramayu"
+    />
+    <title>Smart City Indramayu | Digital Transformation</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  </head>
+  <body>
+    <div class="splash-screen">
+      <div class="splash-content">
+        <div class="logo-animation">
+          <div class="logo-circle">
+            <i class="fas fa-city"></i>
+          </div>
+          <div class="logo-text">
+            <h1>Smart City <span>Indramayu</span></h1>
+            <p class="tagline">Digital Transformation for Sustainable Living</p>
+          </div>
+        </div>
+
+        <div class="loading-container">
+          <div class="loading-bar">
+            <div class="loading-progress"></div>
+          </div>
+          <p class="loading-text">Initializing Smart City Library System...</p>
+          <div class="loading-stats">
+            <div class="loading-stat">
+              <i class="fas fa-check-circle"></i>
+              <span>Authentication System ✓</span>
+            </div>
+            <div class="loading-stat">
+              <i class="fas fa-check-circle"></i>
+              <span>Dashboard Modules ✓</span>
+            </div>
+            <div class="loading-stat">
+              <i class="fas fa-check-circle"></i>
+              <span>Data Analytics ✓</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="splash-footer">
+          <p>Kabupaten Indramayu Smart City Initiative 2024</p>
+          <p>Supported by: Dinas Kominfo Kabupaten Indramayu</p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Animate progress bar
+      const progressBar = document.querySelector(".loading-progress");
+      let width = 0;
+      const interval = setInterval(() => {
+        if (width >= 100) {
+          clearInterval(interval);
+          setTimeout(() => {
+            window.location.href = "login.html";
+          }, 500);
+        } else {
+          width += 2;
+          progressBar.style.width = width + "%";
+        }
+      }, 50);
+    </script>
+  </body>
+</html>

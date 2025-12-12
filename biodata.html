@@ -1,0 +1,1714 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Development Team | Smart City Indramayu</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/team.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* ===== GLOBAL STYLES ===== */
+      :root {
+        --primary: #4361ee;
+        --primary-dark: #3a0ca3;
+        --secondary: #7209b7;
+        --accent: #f72585;
+        --success: #4cc9f0;
+        --warning: #f8961e;
+        --danger: #f94144;
+        --light: #f8f9fa;
+        --dark: #212529;
+        --gray: #6c757d;
+        --gray-light: #e9ecef;
+        --border-radius: 16px;
+        --box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+        --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+        color: var(--dark);
+        line-height: 1.6;
+        min-height: 100vh;
+      }
+
+      /* ===== MAIN CONTAINER ===== */
+      .team-page {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+
+      /* ===== HEADER ===== */
+      .team-header {
+        background: linear-gradient(
+          135deg,
+          var(--primary) 0%,
+          var(--primary-dark) 100%
+        );
+        border-radius: var(--border-radius);
+        padding: 60px 40px;
+        margin-bottom: 40px;
+        color: white;
+        text-align: center;
+        box-shadow: var(--box-shadow);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .team-header::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url("https://img.okezone.com/content/2022/12/15/408/2727549/begini-asal-usul-kenapa-kota-indramayu-dijuluki-kota-mangga-8Dnso379HR.JPG");
+        background-size: cover;
+        background-position: center;
+        opacity: 0.1;
+      }
+
+      .header-content {
+        position: relative;
+        z-index: 2;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .header-logo {
+        font-size: 64px;
+        margin-bottom: 20px;
+        color: white;
+        animation: float 3s ease-in-out infinite;
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+      }
+
+      .header-text h1 {
+        font-size: 2.8rem;
+        font-weight: 700;
+        margin-bottom: 15px;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+      }
+
+      .header-text p {
+        font-size: 1.2rem;
+        opacity: 0.9;
+        margin-bottom: 30px;
+      }
+
+      .project-info {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+        margin-top: 30px;
+        padding-top: 30px;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      .project-info span {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 0.95rem;
+        opacity: 0.9;
+      }
+
+      .project-info i {
+        font-size: 1.2rem;
+      }
+
+      /* ===== NAVIGATION ===== */
+      .main-nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+        background: white;
+        padding: 20px 30px;
+        border-radius: var(--border-radius);
+        box-shadow: var(--box-shadow);
+      }
+
+      .nav-left,
+      .nav-right {
+        display: flex;
+        gap: 15px;
+      }
+
+      .nav-btn {
+        padding: 12px 25px;
+        background: var(--light);
+        border: 2px solid transparent;
+        border-radius: 50px;
+        color: var(--dark);
+        text-decoration: none;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        transition: var(--transition);
+      }
+
+      .nav-btn:hover {
+        background: var(--primary);
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(67, 97, 238, 0.2);
+        border-color: var(--primary);
+      }
+
+      .nav-btn.primary {
+        background: var(--primary);
+        color: white;
+      }
+
+      .nav-btn.primary:hover {
+        background: var(--primary-dark);
+      }
+
+      /* ===== TEAM INTRODUCTION ===== */
+      .team-intro {
+        background: white;
+        border-radius: var(--border-radius);
+        padding: 50px;
+        margin-bottom: 40px;
+        box-shadow: var(--box-shadow);
+      }
+
+      .intro-content h2 {
+        font-size: 2.2rem;
+        color: var(--dark);
+        margin-bottom: 25px;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .intro-content > p {
+        text-align: center;
+        color: var(--gray);
+        font-size: 1.1rem;
+        line-height: 1.8;
+        max-width: 800px;
+        margin: 0 auto 50px;
+      }
+
+      .mission-stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+      }
+
+      .mission-stat {
+        background: var(--light);
+        padding: 35px;
+        border-radius: var(--border-radius);
+        transition: var(--transition);
+        text-align: center;
+        border: 1px solid transparent;
+      }
+
+      .mission-stat:hover {
+        transform: translateY(-10px);
+        box-shadow: var(--box-shadow);
+        border-color: var(--primary);
+      }
+
+      .mission-stat i {
+        font-size: 48px;
+        color: var(--primary);
+        margin-bottom: 25px;
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .mission-stat h3 {
+        font-size: 1.4rem;
+        margin-bottom: 15px;
+        color: var(--dark);
+      }
+
+      .mission-stat p {
+        color: var(--gray);
+        line-height: 1.7;
+        font-size: 0.95rem;
+      }
+
+      /* ===== TEAM MEMBERS ===== */
+      .team-members {
+        background: white;
+        border-radius: var(--border-radius);
+        padding: 50px;
+        margin-bottom: 40px;
+        box-shadow: var(--box-shadow);
+      }
+
+      .section-title {
+        font-size: 2.2rem;
+        color: var(--dark);
+        text-align: center;
+        margin-bottom: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .section-subtitle {
+        text-align: center;
+        color: var(--gray);
+        font-size: 1.1rem;
+        margin-bottom: 50px;
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .members-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+        gap: 35px;
+      }
+
+      .member-card {
+        background: var(--light);
+        border-radius: var(--border-radius);
+        overflow: hidden;
+        transition: var(--transition);
+        border: 1px solid var(--gray-light);
+        position: relative;
+      }
+
+      .member-card:hover {
+        transform: translateY(-15px);
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.12);
+        border-color: var(--primary);
+      }
+
+      .member-photo {
+        height: 320px;
+        overflow: hidden;
+        position: relative;
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+      }
+
+      .member-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.8s ease;
+        filter: grayscale(20%);
+      }
+
+      .member-card:hover .member-photo img {
+        transform: scale(1.05);
+        filter: grayscale(0%);
+      }
+
+      .member-role-badge {
+        position: absolute;
+        bottom: 25px;
+        right: 25px;
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        color: white;
+        padding: 10px 20px;
+        border-radius: 50px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .member-info {
+        padding: 35px;
+      }
+
+      .member-info h3 {
+        font-size: 1.6rem;
+        color: var(--dark);
+        margin-bottom: 8px;
+        line-height: 1.3;
+      }
+
+      .member-position {
+        color: var(--primary);
+        font-weight: 600;
+        font-size: 1rem;
+        margin-bottom: 25px;
+        padding-bottom: 20px;
+        border-bottom: 2px solid var(--gray-light);
+      }
+
+      .member-details {
+        margin-bottom: 25px;
+      }
+
+      .member-details p {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        color: var(--gray);
+        font-size: 0.95rem;
+        margin-bottom: 12px;
+      }
+
+      .member-details i {
+        width: 20px;
+        color: var(--primary);
+        font-size: 1.1rem;
+      }
+
+      .member-responsibility {
+        background: white;
+        padding: 20px;
+        border-radius: var(--border-radius);
+        margin-bottom: 30px;
+        border-left: 4px solid var(--primary);
+      }
+
+      .member-responsibility strong {
+        color: var(--dark);
+        display: block;
+        margin-bottom: 10px;
+        font-size: 1rem;
+      }
+
+      .member-responsibility p {
+        color: var(--gray);
+        font-size: 0.95rem;
+        line-height: 1.7;
+      }
+
+      .member-contact {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        padding-top: 25px;
+        border-top: 1px solid var(--gray-light);
+      }
+
+      .member-contact a {
+        width: 48px;
+        height: 48px;
+        background: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--dark);
+        text-decoration: none;
+        transition: var(--transition);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        font-size: 1.2rem;
+      }
+
+      .member-contact a:hover {
+        background: var(--primary);
+        color: white;
+        transform: translateY(-5px) scale(1.1);
+        box-shadow: 0 10px 25px rgba(67, 97, 238, 0.3);
+      }
+
+      /* ===== TIMELINE ===== */
+      .project-timeline {
+        background: white;
+        border-radius: var(--border-radius);
+        padding: 50px;
+        margin-bottom: 40px;
+        box-shadow: var(--box-shadow);
+      }
+
+      .timeline {
+        position: relative;
+        max-width: 900px;
+        margin: 50px auto 0;
+        padding-left: 50px;
+      }
+
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 4px;
+        background: linear-gradient(
+          to bottom,
+          var(--primary),
+          var(--secondary)
+        );
+        border-radius: 2px;
+      }
+
+      .timeline-item {
+        position: relative;
+        margin-bottom: 50px;
+        padding-left: 40px;
+      }
+
+      .timeline-item:last-child {
+        margin-bottom: 0;
+      }
+
+      .timeline-item::before {
+        content: "";
+        position: absolute;
+        left: -12px;
+        top: 0;
+        width: 24px;
+        height: 24px;
+        background: white;
+        border: 4px solid var(--primary);
+        border-radius: 50%;
+        z-index: 2;
+      }
+
+      .timeline-date {
+        display: inline-block;
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        color: white;
+        padding: 12px 25px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 0.95rem;
+        margin-bottom: 20px;
+        box-shadow: 0 5px 15px rgba(67, 97, 238, 0.2);
+      }
+
+      .timeline-content {
+        background: var(--light);
+        padding: 30px;
+        border-radius: var(--border-radius);
+        border: 1px solid var(--gray-light);
+        transition: var(--transition);
+      }
+
+      .timeline-content:hover {
+        border-color: var(--primary);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      .timeline-content h3 {
+        font-size: 1.4rem;
+        color: var(--dark);
+        margin-bottom: 15px;
+      }
+
+      .timeline-content p {
+        color: var(--gray);
+        margin-bottom: 20px;
+        font-size: 0.95rem;
+      }
+
+      .timeline-content ul {
+        padding-left: 20px;
+        color: var(--gray);
+        font-size: 0.9rem;
+      }
+
+      .timeline-content li {
+        margin-bottom: 10px;
+        line-height: 1.6;
+      }
+
+      /* ===== FOOTER ===== */
+      .team-footer {
+        background: linear-gradient(
+          135deg,
+          var(--primary) 0%,
+          var(--primary-dark) 100%
+        );
+        border-radius: var(--border-radius);
+        padding: 60px 50px;
+        color: white;
+        box-shadow: var(--box-shadow);
+      }
+
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 50px;
+        margin-bottom: 50px;
+      }
+
+      .footer-section h4 {
+        font-size: 1.4rem;
+        margin-bottom: 25px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: white;
+      }
+
+      .footer-section p {
+        margin-bottom: 15px;
+        opacity: 0.9;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 0.95rem;
+      }
+
+      .footer-section a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: rgba(255, 255, 255, 0.9);
+        text-decoration: none;
+        margin-bottom: 12px;
+        transition: var(--transition);
+        font-size: 0.95rem;
+      }
+
+      .footer-section a:hover {
+        color: white;
+        transform: translateX(5px);
+        opacity: 1;
+      }
+
+      .footer-actions {
+        display: flex;
+        gap: 25px;
+        justify-content: center;
+        margin-bottom: 40px;
+        flex-wrap: wrap;
+      }
+
+      .action-btn {
+        padding: 18px 40px;
+        border: none;
+        border-radius: 50px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        transition: var(--transition);
+        min-width: 280px;
+        justify-content: center;
+      }
+
+      .action-btn.primary {
+        background: white;
+        color: var(--primary);
+      }
+
+      .action-btn.primary:hover {
+        background: var(--light);
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+      }
+
+      .action-btn.secondary {
+        background: rgba(255, 255, 255, 0.1);
+        color: white;
+        border: 2px solid rgba(255, 255, 255, 0.3);
+      }
+
+      .action-btn.secondary:hover {
+        background: rgba(255, 255, 255, 0.2);
+        transform: translateY(-5px);
+        border-color: white;
+      }
+
+      .copyright {
+        text-align: center;
+        padding-top: 40px;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        opacity: 0.8;
+        font-size: 0.9rem;
+      }
+
+      .copyright p {
+        margin-bottom: 10px;
+      }
+
+      /* ===== UTILITIES ===== */
+      .theme-toggle {
+        position: fixed;
+        top: 30px;
+        right: 30px;
+        width: 56px;
+        height: 56px;
+        background: white;
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        color: var(--dark);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        z-index: 1000;
+        transition: var(--transition);
+      }
+
+      .theme-toggle:hover {
+        transform: rotate(45deg) scale(1.1);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+      }
+
+      .back-to-top {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        width: 56px;
+        height: 56px;
+        background: var(--primary);
+        color: white;
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+        z-index: 1000;
+        box-shadow: 0 8px 25px rgba(67, 97, 238, 0.3);
+      }
+
+      .back-to-top.show {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .back-to-top:hover {
+        background: var(--primary-dark);
+        transform: translateY(-5px) scale(1.1);
+        box-shadow: 0 12px 30px rgba(67, 97, 238, 0.4);
+      }
+
+      .scroll-indicator {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 4px;
+        background: rgba(255, 255, 255, 0.1);
+        z-index: 1001;
+      }
+
+      .scroll-progress {
+        height: 100%;
+        background: linear-gradient(to right, var(--primary), var(--secondary));
+        width: 0%;
+        transition: width 0.3s ease;
+      }
+
+      /* ===== RESPONSIVE DESIGN ===== */
+      @media (max-width: 1200px) {
+        .team-page {
+          padding: 15px;
+        }
+
+        .members-grid {
+          grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+        }
+      }
+
+      @media (max-width: 992px) {
+        .team-header {
+          padding: 50px 30px;
+        }
+
+        .header-text h1 {
+          font-size: 2.3rem;
+        }
+
+        .members-grid {
+          grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+          gap: 30px;
+        }
+
+        .team-intro,
+        .team-members,
+        .project-timeline,
+        .team-footer {
+          padding: 40px 30px;
+        }
+
+        .action-btn {
+          min-width: 250px;
+          padding: 16px 35px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .team-header {
+          padding: 40px 25px;
+        }
+
+        .header-text h1 {
+          font-size: 2rem;
+        }
+
+        .header-logo {
+          font-size: 48px;
+        }
+
+        .main-nav {
+          flex-direction: column;
+          gap: 15px;
+          padding: 20px;
+        }
+
+        .nav-left,
+        .nav-right {
+          width: 100%;
+          justify-content: center;
+        }
+
+        .members-grid {
+          grid-template-columns: 1fr;
+          gap: 25px;
+        }
+
+        .mission-stats {
+          grid-template-columns: 1fr;
+          gap: 25px;
+        }
+
+        .project-info {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        .timeline {
+          padding-left: 30px;
+        }
+
+        .footer-content {
+          grid-template-columns: 1fr;
+          gap: 35px;
+        }
+
+        .footer-actions {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .action-btn {
+          width: 100%;
+          max-width: 300px;
+        }
+
+        .theme-toggle {
+          top: 20px;
+          right: 20px;
+          width: 48px;
+          height: 48px;
+          font-size: 20px;
+        }
+
+        .back-to-top {
+          bottom: 20px;
+          right: 20px;
+          width: 48px;
+          height: 48px;
+          font-size: 20px;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .team-page {
+          padding: 10px;
+        }
+
+        .team-header,
+        .team-intro,
+        .team-members,
+        .project-timeline,
+        .team-footer {
+          padding: 35px 25px;
+        }
+
+        .header-text h1 {
+          font-size: 1.8rem;
+        }
+
+        .header-text p {
+          font-size: 1rem;
+        }
+
+        .section-title {
+          font-size: 1.8rem;
+        }
+
+        .section-subtitle {
+          font-size: 1rem;
+          margin-bottom: 40px;
+        }
+
+        .member-photo {
+          height: 280px;
+        }
+
+        .member-info {
+          padding: 25px;
+        }
+
+        .member-info h3 {
+          font-size: 1.4rem;
+        }
+
+        .timeline {
+          padding-left: 25px;
+        }
+
+        .timeline-content {
+          padding: 25px;
+        }
+
+        .nav-btn {
+          padding: 10px 20px;
+          font-size: 0.9rem;
+        }
+      }
+
+      /* ===== ANIMATIONS ===== */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .team-header,
+      .team-intro,
+      .team-members,
+      .project-timeline,
+      .team-footer {
+        animation: fadeInUp 0.8s ease-out;
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.05);
+        }
+      }
+
+      .member-role-badge {
+        animation: pulse 2s infinite;
+      }
+
+      /* ===== DARK THEME ===== */
+      [data-theme="dark"] {
+        --light: #1a1a2e;
+        --dark: #e6e6e6;
+        --gray: #b0b0b0;
+        --gray-light: #2d2d44;
+      }
+
+      [data-theme="dark"] body {
+        background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 100%);
+      }
+
+      [data-theme="dark"] .member-card,
+      [data-theme="dark"] .timeline-content,
+      [data-theme="dark"] .mission-stat {
+        background: #2d2d44;
+        border-color: #3d3d5c;
+      }
+
+      [data-theme="dark"] .member-responsibility {
+        background: #3d3d5c;
+      }
+
+      [data-theme="dark"] .member-contact a {
+        background: #3d3d5c;
+        color: var(--dark);
+      }
+
+      [data-theme="dark"] .team-intro,
+      [data-theme="dark"] .team-members,
+      [data-theme="dark"] .project-timeline {
+        background: #2d2d44;
+      }
+
+      [data-theme="dark"] .main-nav {
+        background: #2d2d44;
+      }
+
+      [data-theme="dark"] .nav-btn {
+        background: #3d3d5c;
+        color: var(--dark);
+      }
+    </style>
+  </head>
+  <body data-theme="light">
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-progress" id="scrollProgress"></div>
+    </div>
+
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Main Container -->
+    <div class="team-page">
+      <!-- Navigation -->
+      <nav class="main-nav">
+        <div class="nav-left">
+          <a href="login.html" class="nav-btn">
+            <i class="fas fa-arrow-left"></i>
+            <span>Back to Login</span>
+          </a>
+        </div>
+        <div class="nav-right">
+          <a href="#team-members" class="nav-btn">
+            <i class="fas fa-users"></i>
+            <span>View Team</span>
+          </a>
+          <a href="#timeline" class="nav-btn">
+            <i class="fas fa-project-diagram"></i>
+            <span>Timeline</span>
+          </a>
+        </div>
+      </nav>
+
+      <!-- Header -->
+      <header class="team-header">
+        <div class="header-content">
+          <div class="header-logo">
+            <i class="fas fa-city"></i>
+          </div>
+          <div class="header-text">
+            <h1>Smart City Indramayu Development Team</h1>
+            <p>
+              Meet the dedicated professionals behind our digital transformation
+              journey
+            </p>
+          </div>
+          <div class="project-info">
+            <span
+              ><i class="fas fa-calendar-alt"></i> Project: September - Desember
+              2025</span
+            >
+            <span><i class="fas fa-map-marker-alt"></i> Indramayu Regency</span>
+            <span><i class="fas fa-tasks"></i> Implementation Phase</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Team Introduction -->
+      <section class="team-intro">
+        <div class="intro-content">
+          <h2><i class="fas fa-users"></i> About Our Team</h2>
+          <p>
+            We are a multidisciplinary team of IT specialists, urban planners,
+            and innovation experts committed to transforming Indramayu into a
+            sustainable, efficient, and citizen-friendly smart city. Our
+            collaborative approach ensures holistic solutions for urban
+            challenges.
+          </p>
+
+          <div class="mission-stats">
+            <div class="mission-stat">
+              <i class="fas fa-bullseye"></i>
+              <h3>Our Vision</h3>
+              <p>
+                Establish Indramayu as a leading digital city in Indonesia by
+                2025, recognized for innovation and excellence in public
+                services.
+              </p>
+            </div>
+
+            <div class="mission-stat">
+              <i class="fas fa-rocket"></i>
+              <h3>Our Mission</h3>
+              <p>
+                Implement integrated digital solutions that enhance public
+                services, promote sustainable development, and foster inclusive
+                growth.
+              </p>
+            </div>
+
+            <div class="mission-stat">
+              <i class="fas fa-handshake"></i>
+              <h3>Core Values</h3>
+              <p>
+                Innovation, collaboration, transparency, and citizen-centric
+                approach in every smart city initiative we undertake.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Team Members -->
+      <section class="team-members" id="team-members">
+        <h2 class="section-title">
+          <i class="fas fa-user-tie"></i> Core Development Team
+        </h2>
+        <p class="section-subtitle">
+          Meet our 5 dedicated experts with diverse skills in smart city
+          implementation
+        </p>
+
+        <div class="members-grid">
+          <!-- Member 1 -->
+          <div class="member-card">
+            <div class="member-photo">
+              <img
+                src="assets/images/1.jpg"
+                alt="Agung Ubaidillah"
+                loading="lazy"
+              />
+              <div class="member-role-badge">
+                <i class="fas fa-crown"></i>
+                <span>Team 1</span>
+              </div>
+            </div>
+            <div class="member-info">
+              <h3>Agung Ubaidillah</h3>
+              <p class="member-position">Team 1</p>
+
+              <div class="member-details">
+                <p>
+                  <i class="fas fa-graduation-cap"></i> Student Smart City
+                  Information Syestems
+                </p>
+                <p><i class="fas fa-briefcase"></i> 2307002</p>
+                <p>
+                  <i class="fas fa-map-marker-alt"></i> Indramayu State
+                  Polythecnic
+                </p>
+              </div>
+
+              <div class="member-responsibility">
+                <strong>Motto</strong>
+                <p>Action Speaks Louder Than Plans.</p>
+              </div>
+
+              <div class="member-contact">
+                <a href="mailto:arizki@indramayukab.go.id" aria-label="Email">
+                  <i class="fas fa-envelope"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                  <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="tel:+628123456789" aria-label="Phone">
+                  <i class="fas fa-phone"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Member 2 -->
+          <div class="member-card">
+            <div class="member-photo">
+              <img src="assets/images/3.jpg" alt="ali" loading="lazy" />
+              <div class="member-role-badge">
+                <i class="fas fa-microchip"></i>
+                <span>Team 2</span>
+              </div>
+            </div>
+            <div class="member-info">
+              <h3>Erieke Septia Ningrum</h3>
+              <p class="member-position">Team 2</p>
+
+              <div class="member-details">
+                <p>
+                  <i class="fas fa-graduation-cap"></i> Student Smart City
+                  Information Syestems
+                </p>
+                <p><i class="fas fa-briefcase"></i> 2307010</p>
+                <p>
+                  <i class="fas fa-map-marker-alt"></i> Indramayu State
+                  Polythecnic
+                </p>
+              </div>
+
+              <div class="member-responsibility">
+                <strong>Motto</strong>
+                <p>Learn Daily, Grow Always</p>
+              </div>
+
+              <div class="member-contact">
+                <a href="mailto:bsantoso@indramayukab.go.id" aria-label="Email">
+                  <i class="fas fa-envelope"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                  <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="tel:+628234567890" aria-label="Phone">
+                  <i class="fas fa-phone"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Member 3 -->
+          <div class="member-card">
+            <div class="member-photo">
+              <img src="assets/images/5.jpg" alt="Faiz Ali" loading="lazy" />
+              <div class="member-role-badge">
+                <i class="fas fa-database"></i>
+                <span>Team 3</span>
+              </div>
+            </div>
+            <div class="member-info">
+              <h3>Faiz Ali</h3>
+              <p class="member-position">Team 3</p>
+
+              <div class="member-details">
+                <p>
+                  <i class="fas fa-graduation-cap"></i> Student Smart City
+                  Information Syestems
+                </p>
+                <p><i class="fas fa-briefcase"></i> 2307011</p>
+                <p>
+                  <i class="fas fa-map-marker-alt"></i> Indramayu State
+                  Polythecnic
+                </p>
+              </div>
+
+              <div class="member-responsibility">
+                <strong>Motto</strong>
+                <p>Progress Over Perfection</p>
+              </div>
+
+              <div class="member-contact">
+                <a href="mailto:cdewi@indramayukab.go.id" aria-label="Email">
+                  <i class="fas fa-envelope"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                  <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="tel:+628345678901" aria-label="Phone">
+                  <i class="fas fa-phone"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Member 4 -->
+
+          <div class="member-card">
+            <div class="member-photo">
+              <img src="assets/images/2.jpg" alt="Faiz Ali" loading="lazy" />
+              <div class="member-role-badge">
+                <i class="fas fa-database"></i>
+                <span>Team 4</span>
+              </div>
+            </div>
+            <div class="member-info">
+              <h3>Gita Lia Vani</h3>
+              <p class="member-position">Team 4</p>
+
+              <div class="member-details">
+                <p>
+                  <i class="fas fa-graduation-cap"></i> Student Smart City
+                  Information Syestems
+                </p>
+                <p><i class="fas fa-briefcase"></i> 2307014</p>
+                <p>
+                  <i class="fas fa-map-marker-alt"></i> Indramayu State
+                  Polythecnic
+                </p>
+              </div>
+
+              <div class="member-responsibility">
+                <strong>Motto</strong>
+                <p>To infinity and beyond!</p>
+              </div>
+
+              <div class="member-contact">
+                <a href="mailto:cdewi@indramayukab.go.id" aria-label="Email">
+                  <i class="fas fa-envelope"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                  <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="tel:+628345678901" aria-label="Phone">
+                  <i class="fas fa-phone"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Member 5 -->
+          <div class="member-card">
+            <div class="member-photo">
+              <img src="assets/images/4.jpg" alt="susi" loading="lazy" />
+              <div class="member-role-badge">
+                <i class="fas fa-palette"></i>
+                <span>Team 5</span>
+              </div>
+            </div>
+            <div class="member-info">
+              <h3>Susi Diana</h3>
+              <p class="member-position">Team 5</p>
+
+              <div class="member-details">
+                <p>
+                  <i class="fas fa-graduation-cap"></i> Student Smart City
+                  Information Syestems
+                </p>
+                <p><i class="fas fa-briefcase"></i> 2307025</p>
+                <p>
+                  <i class="fas fa-map-marker-alt"></i> Indramayu state
+                  polytechnic
+                </p>
+              </div>
+
+              <div class="member-responsibility">
+                <strong>Motto:</strong>
+                <p>Small Steps, Big Impact</p>
+              </div>
+
+              <div class="member-contact">
+                <a href="mailto:esari@indramayukab.go.id" aria-label="Email">
+                  <i class="fas fa-envelope"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                  <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="tel:+628567890123" aria-label="Phone">
+                  <i class="fas fa-phone"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="team-footer">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4><i class="fas fa-city"></i> Smart City Indramayu</h4>
+            <p>
+              <i class="fas fa-building"></i> Dinas Komunikasi dan Informatika
+            </p>
+            <p><i class="fas fa-map-pin"></i> Kabupaten Indramayu, West Java</p>
+            <p><i class="fas fa-calendar"></i> Established: 2023</p>
+          </div>
+
+          <div class="footer-section">
+            <h4><i class="fas fa-phone"></i> Contact Information</h4>
+            <p><i class="fas fa-phone-alt"></i> (0234) 210000</p>
+            <p><i class="fas fa-envelope"></i> smartcity@indramayukab.go.id</p>
+            <p>
+              <i class="fas fa-map-marker-alt"></i> Jl. MT. Haryono No. 69,
+              Indramayu
+            </p>
+            <a href="#"><i class="fas fa-globe"></i> www.indramayukab.go.id</a>
+          </div>
+
+          <div class="footer-section">
+            <h4><i class="fas fa-link"></i> Quick Links</h4>
+            <a href="#"
+              ><i class="fas fa-file-alt"></i> Project Documentation</a
+            >
+            <a href="#"><i class="fas fa-chart-bar"></i> Technical Reports</a>
+            <a href="#"><i class="fas fa-book"></i> User Manuals</a>
+            <a href="#"
+              ><i class="fas fa-question-circle"></i> Frequently Asked
+              Questions</a
+            >
+            <a href="#"><i class="fas fa-download"></i> Download Resources</a>
+          </div>
+        </div>
+
+        <div class="footer-actions">
+          <button id="continueToDashboard" class="action-btn primary">
+            <i class="fas fa-arrow-right"></i>
+            <span>Continue to Smart City Dashboard</span>
+          </button>
+          <button id="backToLogin" class="action-btn secondary">
+            <i class="fas fa-sign-out-alt"></i>
+            <span>Back to Login Page</span>
+          </button>
+        </div>
+
+        <div class="copyright">
+          <p>
+            &copy; 2024 Smart City Indramayu Educational Mini Library. All
+            Rights Reserved.
+          </p>
+          <p>
+            Version 2.1.0 | Last Updated: March 2024 | Developed KELOMPOK 5
+            <i class="fas fa-heart" style="color: #ff6b6b"></i> D4 SIKC 3A
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      // ===== DOM ELEMENTS =====
+      const themeToggle = document.getElementById("themeToggle");
+      const backToTop = document.getElementById("backToTop");
+      const scrollProgress = document.getElementById("scrollProgress");
+      const body = document.body;
+
+      // ===== THEME TOGGLE =====
+      const savedTheme = localStorage.getItem("smartCityTheme") || "light";
+      body.setAttribute("data-theme", savedTheme);
+      updateThemeIcon(savedTheme);
+
+      themeToggle.addEventListener("click", () => {
+        const currentTheme = body.getAttribute("data-theme");
+        const newTheme = currentTheme === "light" ? "dark" : "light";
+
+        body.setAttribute("data-theme", newTheme);
+        localStorage.setItem("smartCityTheme", newTheme);
+        updateThemeIcon(newTheme);
+
+        showNotification(`Switched to ${newTheme} mode`);
+      });
+
+      function updateThemeIcon(theme) {
+        const icon = themeToggle.querySelector("i");
+        icon.className = theme === "light" ? "fas fa-moon" : "fas fa-sun";
+      }
+
+      // ===== BACK TO TOP =====
+      window.addEventListener("scroll", () => {
+        // Show/hide back to top button
+        if (window.pageYOffset > 300) {
+          backToTop.classList.add("show");
+        } else {
+          backToTop.classList.remove("show");
+        }
+
+        // Update scroll progress
+        const winScroll =
+          document.body.scrollTop || document.documentElement.scrollTop;
+        const height =
+          document.documentElement.scrollHeight -
+          document.documentElement.clientHeight;
+        const scrolled = (winScroll / height) * 100;
+        scrollProgress.style.width = scrolled + "%";
+      });
+
+      backToTop.addEventListener("click", () => {
+        window.scrollTo({
+          top: 0,
+          behavior: "smooth",
+        });
+      });
+
+      // ===== NAVIGATION BUTTONS =====
+      document
+        .getElementById("continueToDashboard")
+        .addEventListener("click", (e) => {
+          const btn = e.target.closest("button");
+          const originalText = btn.innerHTML;
+
+          // Show loading state
+          btn.innerHTML =
+            '<i class="fas fa-spinner fa-spin"></i><span>Loading Dashboard...</span>';
+          btn.disabled = true;
+
+          // Store session
+          localStorage.setItem("smartCityLoggedIn", "true");
+          sessionStorage.setItem("lastVisit", new Date().toISOString());
+
+          // Simulate loading and redirect
+          setTimeout(() => {
+            window.location.href = "dashboard.html";
+          }, 1500);
+        });
+
+      document.getElementById("backToLogin").addEventListener("click", () => {
+        // Clear session and redirect
+        localStorage.removeItem("smartCityLoggedIn");
+        sessionStorage.clear();
+        window.location.href = "login.html";
+      });
+
+      // ===== SMOOTH SCROLLING =====
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const targetId = this.getAttribute("href");
+          if (targetId === "#") return;
+
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            window.scrollTo({
+              top: targetElement.offsetTop - 100,
+              behavior: "smooth",
+            });
+          }
+        });
+      });
+
+      // ===== ANIMATIONS ON SCROLL =====
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px",
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("animated");
+          }
+        });
+      }, observerOptions);
+
+      // Observe elements for animation
+      document
+        .querySelectorAll(".member-card, .mission-stat, .timeline-item")
+        .forEach((el) => {
+          observer.observe(el);
+        });
+
+      // ===== MEMBER CARD INTERACTIONS =====
+      const memberCards = document.querySelectorAll(".member-card");
+      memberCards.forEach((card) => {
+        card.addEventListener("mouseenter", () => {
+          card.style.zIndex = "10";
+        });
+
+        card.addEventListener("mouseleave", () => {
+          card.style.zIndex = "1";
+        });
+      });
+
+      // ===== CONTACT LINK EFFECTS =====
+      const contactLinks = document.querySelectorAll(".member-contact a");
+      contactLinks.forEach((link) => {
+        link.addEventListener("mouseenter", () => {
+          link.style.transform = "translateY(-8px) scale(1.15)";
+        });
+
+        link.addEventListener("mouseleave", () => {
+          link.style.transform = "translateY(0) scale(1)";
+        });
+      });
+
+      // ===== NOTIFICATION SYSTEM =====
+      function showNotification(message, type = "info") {
+        // Remove existing notifications
+        const existingNotifications =
+          document.querySelectorAll(".notification");
+        existingNotifications.forEach((notification) => {
+          notification.remove();
+        });
+
+        // Create notification
+        const notification = document.createElement("div");
+        notification.className = `notification notification-${type}`;
+        notification.innerHTML = `
+                <div class="notification-content">
+                    <i class="fas fa-${getNotificationIcon(type)}"></i>
+                    <span>${message}</span>
+                </div>
+                <button class="notification-close" aria-label="Close notification">
+                    <i class="fas fa-times"></i>
+                </button>
+            `;
+
+        // Style notification
+        notification.style.cssText = `
+                position: fixed;
+                top: 30px;
+                right: 30px;
+                background: ${getNotificationColor(type)};
+                color: white;
+                padding: 18px 25px;
+                border-radius: 12px;
+                box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 20px;
+                z-index: 9999;
+                animation: slideInRight 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+                max-width: 450px;
+                transform: translateX(120%);
+            `;
+
+        // Add animation keyframes
+        if (!document.getElementById("notification-animations")) {
+          const style = document.createElement("style");
+          style.id = "notification-animations";
+          style.textContent = `
+                    @keyframes slideInRight {
+                        from { transform: translateX(120%); opacity: 0; }
+                        to { transform: translateX(0); opacity: 1; }
+                    }
+                    @keyframes slideOutRight {
+                        from { transform: translateX(0); opacity: 1; }
+                        to { transform: translateX(120%); opacity: 0; }
+                    }
+                `;
+          document.head.appendChild(style);
+        }
+
+        document.body.appendChild(notification);
+
+        // Animate in
+        setTimeout(() => {
+          notification.style.transform = "translateX(0)";
+        }, 10);
+
+        // Close button
+        const closeBtn = notification.querySelector(".notification-close");
+        closeBtn.addEventListener("click", () => {
+          notification.style.animation =
+            "slideOutRight 0.4s cubic-bezier(0.4, 0, 0.2, 1)";
+          setTimeout(() => {
+            notification.remove();
+          }, 400);
+        });
+
+        // Auto-remove after 5 seconds
+        setTimeout(() => {
+          if (notification.parentNode) {
+            notification.style.animation =
+              "slideOutRight 0.4s cubic-bezier(0.4, 0, 0.2, 1)";
+            setTimeout(() => {
+              notification.remove();
+            }, 400);
+          }
+        }, 5000);
+      }
+
+      function getNotificationIcon(type) {
+        const icons = {
+          success: "check-circle",
+          error: "exclamation-circle",
+          warning: "exclamation-triangle",
+          info: "info-circle",
+        };
+        return icons[type] || "info-circle";
+      }
+
+      function getNotificationColor(type) {
+        const colors = {
+          success: "#10b981",
+          error: "#ef4444",
+          warning: "#f59e0b",
+          info: "#3b82f6",
+        };
+        return colors[type] || "#3b82f6";
+      }
+
+      // ===== INITIALIZE PAGE =====
+      window.addEventListener("load", () => {
+        // Show welcome notification
+        setTimeout(() => {
+          showNotification(
+            "Welcome to Smart City Indramayu Team Profile!",
+            "info"
+          );
+        }, 1000);
+
+        // Add animated class to initially visible elements
+        const visibleElements = document.querySelectorAll(
+          ".team-header, .main-nav"
+        );
+        visibleElements.forEach((el) => {
+          el.classList.add("animated");
+        });
+      });
+
+      // ===== KEYBOARD NAVIGATION =====
+      document.addEventListener("keydown", (e) => {
+        // Escape key closes notifications
+        if (e.key === "Escape") {
+          document.querySelectorAll(".notification").forEach((notification) => {
+            notification.remove();
+          });
+        }
+
+        // T key toggles theme
+        if (e.key === "t" || e.key === "T") {
+          if (e.ctrlKey || e.metaKey) {
+            themeToggle.click();
+          }
+        }
+
+        // Home key scrolls to top
+        if (e.key === "Home") {
+          e.preventDefault();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        // End key scrolls to bottom
+        if (e.key === "End") {
+          e.preventDefault();
+          window.scrollTo({
+            top: document.body.scrollHeight,
+            behavior: "smooth",
+          });
+        }
+      });
+
+      // ===== TOUCH DEVICE OPTIMIZATIONS =====
+      if ("ontouchstart" in window) {
+        // Add touch-specific optimizations
+        document.body.classList.add("touch-device");
+
+        // Increase tap target sizes for mobile
+        const tapTargets = document.querySelectorAll(
+          ".nav-btn, .member-contact a, .action-btn"
+        );
+        tapTargets.forEach((target) => {
+          target.style.minHeight = "44px";
+          target.style.minWidth = "44px";
+        });
+      }
+    </script>
+  </body>
+</html>

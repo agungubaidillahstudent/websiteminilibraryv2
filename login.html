@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Smart City Indramayu Library</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/login.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="login-page">
+    <div class="login-container">
+      <!-- Left Panel - Information -->
+      <div class="login-info-panel">
+        <div class="info-content">
+          <div class="logo">
+            <i class="fas fa-city"></i>
+            <div>
+              <h1>Smart City</h1>
+              <h2>Indramayu</h2>
+              <p class="subtitle">Educational Mini Library</p>
+            </div>
+          </div>
+
+          <div class="project-description">
+            <h3>About This Platform</h3>
+            <p>
+              This educational mini library showcases the implementation of
+              Smart City technologies in Indramayu Regency, featuring:
+            </p>
+            <ul>
+              <li>
+                <i class="fas fa-check-circle"></i> Smart City Achievements &
+                Awards
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Implementation Case Studies
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Multimedia Resources (Video
+                & Audio)
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Real-time Data Analytics
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Interactive Smart Services
+              </li>
+            </ul>
+          </div>
+
+          <div class="statistics">
+            <div class="stat-item">
+              <h4>85%</h4>
+              <p>Digital Services</p>
+            </div>
+            <div class="stat-item">
+              <h4>150+</h4>
+              <p>IoT Devices</p>
+            </div>
+            <div class="stat-item">
+              <h4>24/7</h4>
+              <p>Monitoring</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Panel - Login Form -->
+      <div class="login-form-panel">
+        <div class="form-container">
+          <div class="form-header">
+            <h2>Welcome Back</h2>
+            <p>Sign in to access Smart City Library</p>
+          </div>
+
+          <form id="loginForm" class="login-form">
+            <div class="form-group">
+              <label for="username">
+                <i class="fas fa-user"></i> Username
+              </label>
+              <input
+                type="text"
+                id="username"
+                placeholder="Enter your username"
+                required
+                autocomplete="username"
+              />
+              <div class="input-feedback"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="password">
+                <i class="fas fa-lock"></i> Password
+              </label>
+              <div class="password-container">
+                <input
+                  type="password"
+                  id="password"
+                  placeholder="Enter your password"
+                  required
+                  autocomplete="current-password"
+                />
+                <button
+                  type="button"
+                  class="toggle-password"
+                  id="togglePassword"
+                >
+                  <i class="fas fa-eye"></i>
+                </button>
+              </div>
+              <div class="input-feedback"></div>
+            </div>
+
+            <div class="form-options">
+              <label class="checkbox-container">
+                <input type="checkbox" id="rememberMe" />
+                <span class="checkmark"></span>
+                Remember me
+              </label>
+              <a href="#" class="forgot-password" id="forgotPassword"
+                >Forgot Password?</a
+              >
+            </div>
+
+            <button type="submit" class="login-btn" id="loginButton">
+              <span>Sign In</span>
+              <i class="fas fa-arrow-right"></i>
+            </button>
+
+            <div class="demo-credentials">
+              <h4>Demo Credentials:</h4>
+              <p><strong>Username:</strong> smartcity_user</p>
+              <p><strong>Password:</strong> indramayu123</p>
+              <p class="hint">(You can also use "admin" / "admin123")</p>
+            </div>
+
+            <div class="form-footer">
+              <p>
+                New to Smart City Platform?
+                <a href="#" id="requestAccess">Request Access</a>
+              </p>
+            </div>
+          </form>
+
+          <div class="security-notice">
+            <i class="fas fa-shield-alt"></i>
+            <span>Secure SSL Connection • GDPR Compliant</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Notification System -->
+    <div id="notificationContainer" class="notification-container"></div>
+
+    <!-- Forgot Password Modal -->
+    <div id="forgotPasswordModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h3><i class="fas fa-key"></i> Reset Password</h3>
+        <p>Enter your email to receive password reset instructions:</p>
+        <input
+          type="email"
+          placeholder="your.email@example.com"
+          id="resetEmail"
+        />
+        <button class="modal-btn" id="sendReset">Send Reset Link</button>
+        <p class="modal-note">
+          Note: This is a demo. In production, this would send an actual email.
+        </p>
+      </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+  </body>
+</html>
